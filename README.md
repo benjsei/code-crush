@@ -17,7 +17,15 @@ Le lecteur doit pouvoir repartir avec un plaisir nommé dans ses mots, une frict
 ## Tester une édition
 Ouvrir « Exemple » pour consulter un résultat fictif. Pour tester la pertinence, répondre avec une situation vécue, puis demander : « Est-ce que le surnom te ressemble ? Quel moment crains-tu de perdre ? Est-ce que tu aurais envie d’essayer la piste proposée ? » Vérifier aussi un duo, l’absence d’expérience avant l’IA et les réponses sans préférence.
 
+## V5 · Retrouver et découvrir
+
+La V5 conserve les 25 questions et le calcul des personas pour comparer les bilans à réponses identiques. Le premier essai part du plaisir explicitement choisi (question 19) ; le second explore un plaisir voisin du profil actuel. Les duos reçoivent une découverte pour chaque facette. Le Joker et le Caméléon reçoivent une invitation ouverte. Les conseils sont des expériences à essayer, sans prédiction individuelle. Le mode Exemple permet de simuler les douze profils en changeant les scènes actuelles et le plaisir déclaré du personnage fictif.
+
+Les inspirations vidéo sont consultables depuis le bilan. IA Pau nourrit la correction des conditions de génération. Benjamin Code inspire les idées oubliées et la gestion de l’attention. Maggie Appleton explore le logiciel sur mesure et le prototypage manipulable, Shreya Shankar l’enquête sur les erreurs, Daniel Shiffman la création collective et Andrej Karpathy l’expérimentation autour des tokens. Les activités proposées par Code Crush sont des extrapolations éditoriales.
+
 ## Éditions conservées
+
+- [V5 · Deux façons de kiffer](https://benjsei.github.io/code-crush/versions/v5/) — Un plaisir familier et une découverte par profil.
 - [V4 · Le plaisir à garder](https://benjsei.github.io/code-crush/versions/v4/) — Après le persona, découvre ce qui pourrait te manquer et une expérience à tenter avec l’IA.
 - [V3 · Les mascottes par profil](https://benjsei.github.io/code-crush/versions/v3/) — Retrouve les douze illustrations, les duos et le bilan avec les radars.
 - [V2 · La révélation « Tu es… »](https://benjsei.github.io/code-crush/versions/v2/) — Le surnom passe au premier plan avec une mascotte commune.
