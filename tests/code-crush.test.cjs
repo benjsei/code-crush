@@ -77,7 +77,7 @@ test('Le parcours Exemple du site reste conforme au jeu de référence', () => {
 const scenarios = [
   [25,['DDD · Organiser le code autour du métier','MVVM · Isoler l’état d’un écran','EventStorming · Faire émerger les désaccords','Event Modeling · Décrire une tranche réalisable','Développement événementiel · Fiabiliser les réactions']],
   [26,['Green IT','FinOps','SSI / sécurité applicative','Data et usages','Qualité et fiabilité']],
-  [27,['Expertise technique / Staff Engineer','Leadership de guilde','Engineering management','Produit / Product Owner','Chefferie de projet','Scrum Master / facilitation','Spécialisation SSI','Architecture d’entreprise','Data analyst','Évaluation de systèmes IA','Green IT / écoconception','FinOps / ingénierie des coûts','Mobilité hors développement']]
+  [27,['Expertise technique / Staff Engineer','Animation d’une communauté de pratique','Engineering Manager','Produit / Product Owner','Chefferie de projet','Scrum Master / facilitation','Spécialisation SSI','Architecture d’entreprise','Data analyst','Évaluation de systèmes IA','Green IT / écoconception','FinOps / ingénierie des coûts','Mobilité hors développement',"Tech Lead","Direction de département d’ingénierie","SRE / ingénierie de fiabilité","Ingénierie de plateforme","Conception UX / design engineering","Architecture logicielle","Business analyst / analyste métier","Ingénierie qualité / stratégie de test"]]
 ];
 for (const [question,titles] of scenarios) {
   test('Toutes les options positives de Q'+(question+1)+' ont un scénario', () => {
@@ -114,3 +114,73 @@ test('Les périodes restent indépendantes et deux projets concordants détermin
     assert.equal(evaluate('direction(answers).win'),win);
   }
 });
+
+const expectedCareerExamples = {
+  "T": [
+    "Tech Lead",
+    "Animation d’une communauté de pratique",
+    "Engineering Manager"
+  ],
+  "P": [
+    "Ingénierie de plateforme",
+    "FinOps / ingénierie des coûts",
+    "Expertise technique / Staff Engineer"
+  ],
+  "L": [
+    "Tech Lead",
+    "Engineering Manager",
+    "Direction de département d’ingénierie"
+  ],
+  "R": [
+    "SRE / ingénierie de fiabilité",
+    "Data analyst",
+    "Évaluation de systèmes IA"
+  ],
+  "C": [
+    "Tech Lead",
+    "Conception UX / design engineering",
+    "Expertise technique / Staff Engineer"
+  ],
+  "Q": [
+    "Ingénierie qualité / stratégie de test",
+    "Spécialisation SSI",
+    "Évaluation de systèmes IA"
+  ],
+  "F": [
+    "Produit / Product Owner",
+    "Chefferie de projet",
+    "Tech Lead"
+  ],
+  "U": [
+    "Conception UX / design engineering",
+    "Produit / Product Owner",
+    "Data analyst"
+  ],
+  "M": [
+    "Business analyst / analyste métier",
+    "Produit / Product Owner",
+    "Architecture logicielle"
+  ],
+  "S": [
+    "Architecture logicielle",
+    "Expertise technique / Staff Engineer",
+    "Architecture d’entreprise"
+  ],
+  "V": [
+    "Évaluation de systèmes IA",
+    "Green IT / écoconception",
+    "Expertise technique / Staff Engineer"
+  ],
+  "E": [
+    "Tech Lead",
+    "SRE / ingénierie de fiabilité",
+    "Ingénierie de plateforme"
+  ]
+};
+for(const [key, titles] of Object.entries(expectedCareerExamples)){
+  test('Trajectoires visibles même avec un choix explicite : '+profiles.get(key).name,()=>{
+    const {output}=report(profiles.get(key).scenes,{27:[12]});
+    for(const title of titles)assert.ok(output.includes('<summary>'+title+'</summary>'));
+    assert.ok(output.includes('<h4>Mobilité hors développement</h4>'));
+  });
+}
