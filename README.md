@@ -1,64 +1,43 @@
 # Code Crush ♥
-[Ouvrir le questionnaire](https://benjsei.github.io/code-crush/) · [Comparer les éditions jouables](https://benjsei.github.io/code-crush/versions/)
+[Essayer la V6](https://benjsei.github.io/code-crush/versions/v6/) · [Voir les 12 profils illustrés](docs/profils.md) · [Comparer les versions](https://benjsei.github.io/code-crush/versions/)
 
-## Intention produit
-Donner aux personnes qui développent un instantané de ce qui leur plaît dans le travail. Le persona illustré ouvre la conversation. La question décisive vient ensuite : **« Si je délègue une partie de ce travail à l’IA, quel moment ai-je envie de garder, et comment puis-je le retrouver ? »**
+**Qu’est-ce qui me plaît encore dans le développement avec l’IA, et quel travail ai-je envie d’essayer ensuite ?** Code Crush aide un développeur à répondre à cette question en partant de situations vécues. Le résultat sert aussi de support à un entretien de développement professionnel, si la personne souhaite le partager.
 
-Le lecteur doit pouvoir repartir avec un plaisir nommé dans ses mots, une friction possible, une expérience à tenter sur un vrai sujet et une direction à explorer. Les surnoms restent ludiques et révisables. La reconnaissance par les collègues, l’envie personnelle et la compétence sont trois notions distinctes. Le prototype sert à tester le rendu et la compréhension individuelle, sans consolidation des réponses.
+## Ce que la personne obtient aujourd’hui
 
-## Les personas en un coup d’œil
+En 28 questions, elle découvre un persona illustré, les moments qu’elle aime avant et avec l’IA, un plaisir à préserver et une expérience nouvelle à tenter. Trois dimensions donnent du relief au bilan :
 
-Pour ouvrir la discussion, pars d’une scène dans laquelle tu te reconnais. Un collègue peut être la référence de l’équipe pour les incidents et préférer transmettre ou soigner une interface. **« Quand on vient te chercher pour ça, quel moment as-tu envie de garder pour toi ? »** est une bonne question à poser avant de proposer une piste. Les scènes ci-dessous sont anonymisées et illustratives.
+| Dimension | Exemple |
+| --- | --- |
+| Le geste qui plaît | Organiser les modules selon le métier en DDD, isoler un ViewModel ou faire émerger une exception en EventStorming. |
+| Le sujet qui attire | Réduire les ressources consommées (Green IT), le coût par dossier (FinOps), ou clarifier les droits d’approbation (SSI). Plusieurs profils peuvent aimer le même chantier. |
+| Le parcours à essayer | Animer une guilde, accompagner une équipe, aller vers le produit, la chefferie de projet, la data, l’architecture ou l’évaluation de systèmes IA. Chaque piste choisie débouche sur une expérience concrète. |
 
-| Mascotte | Persona | Son style et le moment qui lui plaît | Comment ce plaisir peut évoluer avec l’IA |
-| :---: | --- | --- | --- |
-| <img src="docs/personas/prof.webp" width="84" alt=""> | **Le Prof** | Faire grandir quelqu’un. On vient lui demander un coup de main sur un framework. Son moment préféré arrive le jour où le collègue explique lui-même l’astuce à un autre. | Si chacun consulte son agent en solo, les occasions de transmettre se raréfient. L’IA peut préparer un cas piégeux. Le Prof garde le plaisir de choisir l’indice qui provoquera le déclic. |
-| <img src="docs/personas/machine.webp" width="84" alt=""> | **La Machine** | Se débarrasser d’une corvée pour de bon. Quand l’équipe recopie les mêmes chiffres pour chaque version, elle a déjà envie de fabriquer le bouton qui fera la prochaine mise à jour. | Valider une succession de tâches générées peut devenir une nouvelle corvée. Elle peut utiliser l’IA pour fabriquer un petit outil avec la personne qui fait la saisie, puis revenir la voir quand elle s’en sert toute seule. |
-| <img src="docs/personas/chef-orchestre.webp" width="84" alt=""> | **Le Chef d’orchestre** | Faire émerger une décision collective. Quand dev, test et métier repartent d’une réunion avec trois lectures différentes, il aime les réunir autour d’un exemple sur lequel ils peuvent trancher. | Coordonner plusieurs agents peut lui faire perdre les échanges qui lui plaisent. Il peut leur faire préparer deux prototypes, puis animer la discussion où l’équipe invente une troisième voie. |
-| <img src="docs/personas/detective.webp" width="84" alt=""> | **Le Détective** | Comprendre pourquoi. Face à un traitement en échec, il suit les traces jusqu’à l’événement qui explique pourquoi il casse certains jours seulement. | Une réponse immédiate peut lui voler le plaisir de l’enquête. Il peut confier à l’agent la collecte des indices, formuler sa propre hypothèse et choisir l’essai qui pourrait la démentir. |
-| <img src="docs/personas/plume.webp" width="84" alt=""> | **La Plume** | Rendre les choses lisibles. Quand une règle de calcul tient dans une fonction qu’un collègue comprend à la première lecture, elle a envie de lui montrer le résultat. | La relecture de gros volumes générés peut l’éloigner du geste qu’elle aime. Elle peut garder une règle délicate à réécrire elle-même, ou retrouver ce plaisir de la justesse en réglant au doigt le mouvement d’une interface. |
-| <img src="docs/personas/crash-testeur.webp" width="84" alt=""> | **Le Crash-testeur** | Trouver l’exception qui change tout. En atelier, alors que le parcours semble clair, il demande ce qui se passe si le même fichier arrive une deuxième fois. | Relire une liste de tests générés peut manquer de surprise. Il peut laisser l’IA préparer les données et garder le jeu qu’il aime : changer un détail, faire un pari avec un collègue, puis découvrir le résultat. |
-| <img src="docs/personas/pilote-essai.webp" width="84" alt=""> | **Le Pilote d’essai** | Mettre une première version entre de vraies mains. Sur une migration de fiches produit, son moment préféré est celui où une contributrice essaie le premier gabarit et montre ce qui la bloque. | L’IA lui permet de passer rapidement d’une vieille idée à un prototype. Il peut garder pour lui le premier essai et le choix de ce qui mérite un deuxième vol. |
-| <img src="docs/personas/ethnologue.webp" width="84" alt=""> | **L’Ethnologue** | Observer comment les gens se débrouillent vraiment. En regardant quelqu’un retrouver un document, il remarque que le chemin le plus utile est un vieux favori plutôt que le menu prévu. | Les synthèses de l’IA peuvent lui faire manquer ces petits détours. Il peut observer le geste lui-même, puis utiliser un agent pour fabriquer avec la personne le raccourci qu’elle aurait aimé avoir. |
-| <img src="docs/personas/decodeur.webp" width="84" alt=""> | **Le Décodeur** | Élucider le sens d’une règle. Quand on lui dit qu’une fiche doit toujours être approuvée, il aime découvrir avec le métier qui peut l’ajuster, dans quel état et dans quelle exception. | Il peut déléguer la rédaction de cas à l’IA et garder le dialogue qui fait émerger la nuance. Un petit simulateur permet ensuite au métier de jouer avec les exceptions et d’en découvrir une nouvelle. |
-| <img src="docs/personas/architecte.webp" width="84" alt=""> | **L’Architecte** | Comprendre comment les pièces tiennent ensemble. Quand des pages changent d’adresse, il s’intéresse aux liens entre applications et à ce qui doit continuer de fonctionner après la bascule. | L’agent peut dessiner plusieurs solutions. L’Architecte peut retrouver le plaisir de concevoir en rendant un compromis visible : couper une dépendance dans une maquette et observer avec l’équipe ce qui continue de marcher. |
-| <img src="docs/personas/tete-chercheuse.webp" width="84" alt=""> | **La Tête chercheuse** | Essayer une piste inconnue. Devant deux outils censés faire la même chose, elle a envie de les mettre à l’épreuve sur le cas qui résiste à l’équipe. | Enchaîner les nouveautés peut finir par se ressembler. Elle peut transformer sa veille en laboratoire : prédire le comportement de deux modèles sur un même cas et chercher l’essai qui surprendra tout le monde. |
-| <img src="docs/personas/mecano.webp" width="84" alt=""> | **Le Mécano** | Soulever le capot. Quand un écran réagit bizarrement, il aime descendre dans le framework pour comprendre ce qu’un simple appel déclenche réellement. | Un correctif tout fait peut lui enlever le plaisir de comprendre. Il peut demander à l’IA un exemple minimal, ouvrir le débogueur et suivre lui-même le mécanisme. Les modèles deviennent aussi un nouveau capot à ouvrir. |
+Pour un manager, la conversation commence par **« Qu’as-tu envie d’essayer, et quelle occasion pouvons-nous te donner ? »** Le portrait exprime des préférences déclarées. Une évaluation de compétences ou de performance demanderait d’autres preuves.
 
-### Quand plusieurs plaisirs se dessinent
+<details><summary>Parcourir les 12 personas illustrés</summary>
 
-| Mascotte | Résultat | Comment le lire ensemble |
-| :---: | --- | --- |
-| <img src="docs/personas/prof.webp" width="84" alt=""> <img src="docs/personas/detective.webp" width="84" alt=""> | **Un duo**, par exemple Le Prof × Le Détective | Deux thèmes arrivent en tête. La carte du questionnaire combine leurs accessoires. La personne peut aimer mener l’enquête et préférer encore voir un collègue trouver lui-même la cause. Demande-lui quel moment elle voudrait revivre. |
-| <img src="docs/personas/cameleon.webp" width="84" alt=""> | **Le Caméléon** | Plusieurs envies se partagent la place, ou les scènes retenues sont trop peu nombreuses pour une dominante. Partir d’un souvenir récent aide à choisir une première expérience. |
-| <img src="docs/personas/joker.webp" width="84" alt=""> | **Le Joker** | Aucune scène avec l’IA n’a été retenue. La discussion reste ouverte : « Sur ton dernier projet, quel geste aimerais-tu garder si tu pouvais déléguer tout le reste ? » |
+| Profil | Ce qui plaît | Avec l’IA |
+| --- | --- | --- |
+| <img src="docs/personas/prof.webp" width="44" alt=""> **Le Prof** | Le déclic chez un collègue | Faire préparer le cas par l’IA et garder le moment de transmission. |
+| <img src="docs/personas/machine.webp" width="44" alt=""> **La Machine** | La corvée qui disparaît | Construire un outil sur mesure avec la personne qui s’en sert. |
+| <img src="docs/personas/chef-orchestre.webp" width="44" alt=""> **Le Chef d’orchestre** | Une décision collective | Faire préparer deux prototypes et animer leur confrontation. |
+| <img src="docs/personas/detective.webp" width="44" alt=""> **Le Détective** | La cause enfin comprise | Déléguer la collecte des indices et choisir son hypothèse. |
+| <img src="docs/personas/plume.webp" width="44" alt=""> **La Plume** | Le code qui se lit naturellement | Garder une règle à simplifier ou façonner le geste d’une interface. |
+| <img src="docs/personas/crash-testeur.webp" width="44" alt=""> **Le Crash-testeur** | Le cas limite oublié | Faire générer les données et inventer le scénario de rejeu. |
+| <img src="docs/personas/pilote-essai.webp" width="44" alt=""> **Le Pilote d’essai** | Le premier essai réel | Ressortir une idée du tiroir et observer sa première utilisation. |
+| <img src="docs/personas/ethnologue.webp" width="44" alt=""> **L’Ethnologue** | Le détour de l’utilisateur | Transformer le raccourci observé en prototype avec la personne. |
+| <img src="docs/personas/decodeur.webp" width="44" alt=""> **Le Décodeur** | L’exception qui éclaire la règle | Tester les mots du métier dans une simulation de cas concrets. |
+| <img src="docs/personas/architecte.webp" width="44" alt=""> **L’Architecte** | La bonne frontière dans le code | Comparer deux découpages DDD sur la prochaine évolution. |
+| <img src="docs/personas/tete-chercheuse.webp" width="44" alt=""> **La Tête chercheuse** | La découverte qui surprend | Mettre deux modèles à l’épreuve sur le même cas. |
+| <img src="docs/personas/mecano.webp" width="44" alt=""> **Le Mécano** | Le mécanisme sous le capot | Faire isoler le cas minimal puis suivre l’exécution soi-même. |
 
-## Parcours et règles actuelles
-- 25 questions. Sept scènes avant l’IA et sept avec l’IA alimentent deux radars. Chaque scène propose six moments associés à deux thèmes chacun. Chaque thème apparaît une fois par question. Les réponses neutres ne donnent aucun point. La période avant l’IA peut être passée.
-- Les questions 15 à 17 distinguent les sollicitations réelles des collègues et celles que la personne aimerait recevoir. Les questions 18 à 20 portent sur la délégation, le plaisir à préserver et les freins. Les trois suivantes explorent l’orientation. Les deux dernières confrontent temps réellement libéré et demi-journée idéale.
-- Le surnom vient du radar actuel. Il faut au moins quatre scènes retenues et trois mentions du thème de tête. Deux thèmes de tête à égalité donnent un duo illustré. Des résultats plus dispersés ou trop peu de scènes donnent le Caméléon. Zéro scène retenue donne le Joker.
-- Douze thèmes : expertise technique (Mécano), diagnostic (Détective), craft (Plume), rigueur (Crash-testeur), automatisation (Machine), livraison (Pilote d’essai), usages (Ethnologue), métier (Décodeur), architecture (Architecte), veille (Tête chercheuse), transmission (Prof), décisions collectives (Chef d’orchestre).
-- En V4, après la carte « Tu es… », le choix explicite de la question 19 prime sur le surnom pour proposer un essai. À défaut, un thème dominant qualifié peut suggérer une piste. Dans les autres cas, le bilan propose une expérience ouverte. La friction déclarée est citée séparément de la perte hypothétique. Deux choix d’orientation concordants sur trois priment sur la direction associée à l’expérience.
-- Les radars et les scènes choisies permettent de comprendre d’où vient le portrait. Les écarts entre périodes se lisent avec le nombre de réponses. Le barème est exploratoire et ne mesure ni niveau technique, ni personnalité stable, ni aptitude à un métier.
+</details>
 
-## Tester une édition
-Ouvrir « Exemple » pour consulter un résultat fictif. Pour tester la pertinence, répondre avec une situation vécue, puis demander : « Est-ce que le surnom te ressemble ? Quel moment crains-tu de perdre ? Est-ce que tu aurais envie d’essayer la piste proposée ? » Vérifier aussi un duo, l’absence d’expérience avant l’IA et les réponses sans préférence.
+## Pourquoi financer la prochaine étape ?
 
-## V5 · Retrouver et découvrir
+Le prototype public est jouable, individuel et sans base de réponses centralisée. **La décision proposée est de financer un pilote volontaire.** Vérifier d’abord trois choses : les personnes se reconnaissent-elles dans les scènes ? Repartent-elles avec une piste qu’elles ont envie d’essayer ? Quelques semaines après, ont-elles pu la tester ? Ces résultats guideront le prochain investissement.
 
-La V5 conserve les 25 questions et le calcul des personas pour comparer les bilans à réponses identiques. Le premier essai part du plaisir explicitement choisi (question 19) ; le second explore un plaisir voisin du profil actuel. Les duos reçoivent une découverte pour chaque facette. Le Joker et le Caméléon reçoivent une invitation ouverte. Les conseils sont des expériences à essayer, sans prédiction individuelle. Le mode Exemple permet de simuler les douze profils en changeant les scènes actuelles et le plaisir déclaré du personnage fictif.
+Si le pilote confirme l’intérêt, étudier un espace d’enquêtes avec stockage, campagnes et tableaux de bord agrégés pour repérer les envies d’apprentissage d’un collectif. Définir au préalable la finalité, le volontariat, la confidentialité, les accès et les règles d’agrégation.
 
-Les inspirations vidéo sont consultables depuis le bilan. IA Pau nourrit la correction des conditions de génération. Benjamin Code inspire les idées oubliées et la gestion de l’attention. Maggie Appleton explore le logiciel sur mesure et le prototypage manipulable, Shreya Shankar l’enquête sur les erreurs, Daniel Shiffman la création collective et Andrej Karpathy l’expérimentation autour des tokens. Les activités proposées par Code Crush sont des extrapolations éditoriales.
-
-## Éditions conservées
-
-- [V5 · Deux façons de kiffer](https://benjsei.github.io/code-crush/versions/v5/) — Un plaisir familier et une découverte par profil.
-- [V4 · Le plaisir à garder](https://benjsei.github.io/code-crush/versions/v4/) — Après le persona, découvre ce qui pourrait te manquer et une expérience à tenter avec l’IA.
-- [V3 · Les mascottes par profil](https://benjsei.github.io/code-crush/versions/v3/) — Retrouve les douze illustrations, les duos et le bilan avec les radars.
-- [V2 · La révélation « Tu es… »](https://benjsei.github.io/code-crush/versions/v2/) — Le surnom passe au premier plan avec une mascotte commune.
-- [V1 · Les premiers personas](https://benjsei.github.io/code-crush/versions/v1/) — Le questionnaire à 25 questions, ses deux radars et ses premiers surnoms.
-
-## Publication et retour à une version
-Le site est statique. GitHub Pages sert la racine de `main`. Le questionnaire et ses illustrations sont intégrés dans `index.html`. La galerie est dans `versions/index.html`. Chaque édition porte un numéro et possède sa copie autonome dans `versions/vN/index.html`.
-
-À chaque évolution publiée : relire cette spécification, faire évoluer le bilan ou le parcours, tester les profils et les cas limites concernés, créer un **nouveau dossier d’édition** et mettre à jour ensemble la racine, la galerie et ce README. Conserver les dossiers déjà publiés tels quels. Vérifier les liens publics après le déploiement. Pour remettre une ancienne édition à l’accueil, recopier son HTML dans l’index racine dans un nouveau commit et documenter le changement. Les liens permanents et l’historique Git restent disponibles.
+[Guide des profils et du barème](docs/profils.md) · [Historique des éditions jouables](https://benjsei.github.io/code-crush/versions/)
