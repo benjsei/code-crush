@@ -41,3 +41,9 @@ Le prototype public est jouable, individuel et sans base de réponses centralis�
 Si le pilote confirme l’intérêt, étudier un espace d’enquêtes avec stockage, campagnes et tableaux de bord agrégés pour repérer les envies d’apprentissage d’un collectif. Définir au préalable la finalité, le volontariat, la confidentialité, les accès et les règles d’agrégation.
 
 [Guide des profils et du barème](docs/profils.md) · [Historique des éditions jouables](https://benjsei.github.io/code-crush/versions/)
+
+## Tests automatiques
+
+[Exécutions GitHub Actions](https://github.com/benjsei/code-crush/actions/workflows/tests.yml) · [Jeux de réponses](tests/portraits.json) · [Tests du questionnaire](tests/code-crush.test.cjs)
+
+Avec Node.js 24, lancer `node --test tests/*.test.cjs`. La suite charge le questionnaire courant depuis `index.html`. Pour chaque nouvelle règle ou nouveau profil, modifier dans la même proposition le code, les réponses représentatives et le résultat attendu. Le workflow lance la suite sur les push et les pull requests, et peut être relancé manuellement.

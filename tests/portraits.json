@@ -1,0 +1,1206 @@
+{
+  "example": [
+    "ET",
+    "EC",
+    "RT",
+    "EV",
+    "RL",
+    "TL",
+    "QL",
+    "ET",
+    "LP",
+    "ES",
+    "EV",
+    "RL",
+    "TL",
+    "QL",
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      11
+    ],
+    10,
+    0,
+    4,
+    3,
+    4,
+    4,
+    4,
+    0,
+    7,
+    2,
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "profiles": [
+    {
+      "key": "T",
+      "name": "Le Prof",
+      "discovery": "Inventer un jeu que les autres vont détourner",
+      "scenes": [
+        "ET",
+        "TV",
+        "RT",
+        "QT",
+        "CT",
+        "TL",
+        "PT"
+      ]
+    },
+    {
+      "key": "P",
+      "name": "La Machine",
+      "discovery": "Fabriquer un outil pour une seule personne",
+      "scenes": [
+        "PV",
+        "LP",
+        "PL",
+        "RP",
+        "PM",
+        "EP",
+        "PT"
+      ]
+    },
+    {
+      "key": "L",
+      "name": "Le Chef d’orchestre",
+      "discovery": "Animer un atelier dont personne ne connaît la fin",
+      "scenes": [
+        "LF",
+        "LP",
+        "PL",
+        "CL",
+        "RL",
+        "TL",
+        "QL"
+      ]
+    },
+    {
+      "key": "R",
+      "name": "Le Détective",
+      "discovery": "Découvrir la drôle d’habitude d’un agent",
+      "scenes": [
+        "RC",
+        "RQ",
+        "RT",
+        "RP",
+        "RL",
+        "RM",
+        "RV"
+      ]
+    },
+    {
+      "key": "C",
+      "name": "La Plume",
+      "discovery": "Façonner un geste à l’écran",
+      "scenes": [
+        "RC",
+        "EC",
+        "CF",
+        "CL",
+        "CT",
+        "VC",
+        "MC"
+      ]
+    },
+    {
+      "key": "Q",
+      "name": "Le Crash-testeur",
+      "discovery": "Devenir l’auteur d’une énigme",
+      "scenes": [
+        "SQ",
+        "RQ",
+        "QM",
+        "QT",
+        "QS",
+        "FQ",
+        "QL"
+      ]
+    },
+    {
+      "key": "F",
+      "name": "Le Pilote d’essai",
+      "discovery": "Donner une première vie à une idée enterrée",
+      "scenes": [
+        "LF",
+        "MF",
+        "CF",
+        "UF",
+        "VF",
+        "FQ",
+        "FS"
+      ]
+    },
+    {
+      "key": "U",
+      "name": "L’Ethnologue",
+      "discovery": "Faire du sur-mesure pour trois personnes",
+      "scenes": [
+        "UM",
+        "US",
+        "VU",
+        "UF",
+        "EU",
+        "SU",
+        "EU"
+      ]
+    },
+    {
+      "key": "M",
+      "name": "Le Décodeur",
+      "discovery": "Transformer une exception métier en jeu",
+      "scenes": [
+        "UM",
+        "MF",
+        "QM",
+        "MS",
+        "PM",
+        "RM",
+        "MC"
+      ]
+    },
+    {
+      "key": "S",
+      "name": "L’Architecte",
+      "discovery": "Rendre un compromis visible",
+      "scenes": [
+        "SQ",
+        "US",
+        "ES",
+        "MS",
+        "QS",
+        "SU",
+        "FS"
+      ]
+    },
+    {
+      "key": "V",
+      "name": "La Tête chercheuse",
+      "discovery": "Monter un laboratoire de paris minuscules",
+      "scenes": [
+        "PV",
+        "TV",
+        "VU",
+        "EV",
+        "VF",
+        "VC",
+        "RV"
+      ]
+    },
+    {
+      "key": "E",
+      "name": "Le Mécano",
+      "discovery": "Ouvrir le capot des mots",
+      "scenes": [
+        "ET",
+        "EC",
+        "ES",
+        "EV",
+        "EU",
+        "EP",
+        "EU"
+      ]
+    }
+  ],
+  "duos": [
+    {
+      "keys": [
+        "C",
+        "F"
+      ],
+      "scenes": [
+        "ET",
+        "MF",
+        "CF",
+        "RP",
+        "CT",
+        "FQ",
+        "MC"
+      ]
+    },
+    {
+      "keys": [
+        "C",
+        "L"
+      ],
+      "scenes": [
+        "LF",
+        "EC",
+        "PL",
+        "CL",
+        "EU",
+        "SU",
+        "MC"
+      ]
+    },
+    {
+      "keys": [
+        "C",
+        "M"
+      ],
+      "scenes": [
+        "ET",
+        "MF",
+        "QM",
+        "CL",
+        "CT",
+        "SU",
+        "MC"
+      ]
+    },
+    {
+      "keys": [
+        "C",
+        "P"
+      ],
+      "scenes": [
+        "RC",
+        "EC",
+        "PL",
+        "RP",
+        "PM",
+        "TL",
+        "MC"
+      ]
+    },
+    {
+      "keys": [
+        "C",
+        "Q"
+      ],
+      "scenes": [
+        "SQ",
+        "EC",
+        "QM",
+        "CL",
+        "CT",
+        "FQ",
+        "PT"
+      ]
+    },
+    {
+      "keys": [
+        "C",
+        "S"
+      ],
+      "scenes": [
+        "LF",
+        "EC",
+        "ES",
+        "CL",
+        "QS",
+        "VC",
+        "FS"
+      ]
+    },
+    {
+      "keys": [
+        "C",
+        "T"
+      ],
+      "scenes": [
+        "RC",
+        "TV",
+        "CF",
+        "QT",
+        "CT",
+        "FQ",
+        "RV"
+      ]
+    },
+    {
+      "keys": [
+        "C",
+        "U"
+      ],
+      "scenes": [
+        "UM",
+        "EC",
+        "VU",
+        "CL",
+        "CT",
+        "FQ",
+        "EU"
+      ]
+    },
+    {
+      "keys": [
+        "C",
+        "V"
+      ],
+      "scenes": [
+        "PV",
+        "RQ",
+        "CF",
+        "CL",
+        "PM",
+        "VC",
+        "RV"
+      ]
+    },
+    {
+      "keys": [
+        "E",
+        "C"
+      ],
+      "scenes": [
+        "ET",
+        "EC",
+        "CF",
+        "EV",
+        "VF",
+        "RM",
+        "MC"
+      ]
+    },
+    {
+      "keys": [
+        "E",
+        "F"
+      ],
+      "scenes": [
+        "ET",
+        "MF",
+        "ES",
+        "UF",
+        "EU",
+        "FQ",
+        "QL"
+      ]
+    },
+    {
+      "keys": [
+        "E",
+        "L"
+      ],
+      "scenes": [
+        "LF",
+        "EC",
+        "CF",
+        "EV",
+        "EU",
+        "TL",
+        "QL"
+      ]
+    },
+    {
+      "keys": [
+        "E",
+        "M"
+      ],
+      "scenes": [
+        "ET",
+        "EC",
+        "QM",
+        "EV",
+        "PM",
+        "RM",
+        "FS"
+      ]
+    },
+    {
+      "keys": [
+        "E",
+        "P"
+      ],
+      "scenes": [
+        "RC",
+        "EC",
+        "PL",
+        "QT",
+        "EU",
+        "EP",
+        "PT"
+      ]
+    },
+    {
+      "keys": [
+        "E",
+        "Q"
+      ],
+      "scenes": [
+        "PV",
+        "RQ",
+        "ES",
+        "EV",
+        "QS",
+        "EP",
+        "QL"
+      ]
+    },
+    {
+      "keys": [
+        "E",
+        "R"
+      ],
+      "scenes": [
+        "RC",
+        "EC",
+        "RT",
+        "EV",
+        "EU",
+        "TL",
+        "RV"
+      ]
+    },
+    {
+      "keys": [
+        "E",
+        "S"
+      ],
+      "scenes": [
+        "SQ",
+        "US",
+        "ES",
+        "CL",
+        "EU",
+        "EP",
+        "RV"
+      ]
+    },
+    {
+      "keys": [
+        "E",
+        "T"
+      ],
+      "scenes": [
+        "ET",
+        "TV",
+        "RT",
+        "EV",
+        "EU",
+        "FQ",
+        "QL"
+      ]
+    },
+    {
+      "keys": [
+        "E",
+        "U"
+      ],
+      "scenes": [
+        "UM",
+        "RQ",
+        "ES",
+        "EV",
+        "EU",
+        "SU",
+        "PT"
+      ]
+    },
+    {
+      "keys": [
+        "E",
+        "V"
+      ],
+      "scenes": [
+        "UM",
+        "TV",
+        "ES",
+        "EV",
+        "RL",
+        "VC",
+        "EU"
+      ]
+    },
+    {
+      "keys": [
+        "F",
+        "L"
+      ],
+      "scenes": [
+        "LF",
+        "US",
+        "PL",
+        "CL",
+        "PM",
+        "FQ",
+        "FS"
+      ]
+    },
+    {
+      "keys": [
+        "F",
+        "M"
+      ],
+      "scenes": [
+        "UM",
+        "EC",
+        "QM",
+        "MS",
+        "VF",
+        "FQ",
+        "FS"
+      ]
+    },
+    {
+      "keys": [
+        "F",
+        "S"
+      ],
+      "scenes": [
+        "LF",
+        "MF",
+        "ES",
+        "QT",
+        "EU",
+        "SU",
+        "FS"
+      ]
+    },
+    {
+      "keys": [
+        "F",
+        "T"
+      ],
+      "scenes": [
+        "SQ",
+        "MF",
+        "RT",
+        "UF",
+        "VF",
+        "TL",
+        "PT"
+      ]
+    },
+    {
+      "keys": [
+        "F",
+        "U"
+      ],
+      "scenes": [
+        "UM",
+        "US",
+        "CF",
+        "UF",
+        "QS",
+        "FQ",
+        "PT"
+      ]
+    },
+    {
+      "keys": [
+        "F",
+        "V"
+      ],
+      "scenes": [
+        "PV",
+        "TV",
+        "CF",
+        "UF",
+        "VF",
+        "RM",
+        "MC"
+      ]
+    },
+    {
+      "keys": [
+        "M",
+        "L"
+      ],
+      "scenes": [
+        "UM",
+        "MF",
+        "PL",
+        "CL",
+        "RL",
+        "RM",
+        "EU"
+      ]
+    },
+    {
+      "keys": [
+        "M",
+        "S"
+      ],
+      "scenes": [
+        "SQ",
+        "US",
+        "QM",
+        "MS",
+        "VF",
+        "VC",
+        "MC"
+      ]
+    },
+    {
+      "keys": [
+        "M",
+        "T"
+      ],
+      "scenes": [
+        "ET",
+        "MF",
+        "RT",
+        "MS",
+        "CT",
+        "RM",
+        "FS"
+      ]
+    },
+    {
+      "keys": [
+        "M",
+        "V"
+      ],
+      "scenes": [
+        "UM",
+        "MF",
+        "QM",
+        "CL",
+        "VF",
+        "VC",
+        "RV"
+      ]
+    },
+    {
+      "keys": [
+        "P",
+        "F"
+      ],
+      "scenes": [
+        "PV",
+        "MF",
+        "PL",
+        "UF",
+        "PM",
+        "SU",
+        "FS"
+      ]
+    },
+    {
+      "keys": [
+        "P",
+        "L"
+      ],
+      "scenes": [
+        "PV",
+        "LP",
+        "VU",
+        "CL",
+        "PM",
+        "RM",
+        "QL"
+      ]
+    },
+    {
+      "keys": [
+        "P",
+        "M"
+      ],
+      "scenes": [
+        "UM",
+        "MF",
+        "VU",
+        "EV",
+        "PM",
+        "EP",
+        "PT"
+      ]
+    },
+    {
+      "keys": [
+        "P",
+        "S"
+      ],
+      "scenes": [
+        "SQ",
+        "LP",
+        "ES",
+        "MS",
+        "PM",
+        "TL",
+        "PT"
+      ]
+    },
+    {
+      "keys": [
+        "P",
+        "T"
+      ],
+      "scenes": [
+        "ET",
+        "US",
+        "RT",
+        "RP",
+        "PM",
+        "SU",
+        "PT"
+      ]
+    },
+    {
+      "keys": [
+        "P",
+        "U"
+      ],
+      "scenes": [
+        "UM",
+        "LP",
+        "VU",
+        "QT",
+        "PM",
+        "EP",
+        "EU"
+      ]
+    },
+    {
+      "keys": [
+        "P",
+        "V"
+      ],
+      "scenes": [
+        "PV",
+        "US",
+        "VU",
+        "RP",
+        "PM",
+        "VC",
+        "FS"
+      ]
+    },
+    {
+      "keys": [
+        "Q",
+        "F"
+      ],
+      "scenes": [
+        "PV",
+        "MF",
+        "QM",
+        "UF",
+        "QS",
+        "FQ",
+        "RV"
+      ]
+    },
+    {
+      "keys": [
+        "Q",
+        "L"
+      ],
+      "scenes": [
+        "SQ",
+        "LP",
+        "VU",
+        "CL",
+        "QS",
+        "RM",
+        "QL"
+      ]
+    },
+    {
+      "keys": [
+        "Q",
+        "M"
+      ],
+      "scenes": [
+        "PV",
+        "TV",
+        "QM",
+        "MS",
+        "QS",
+        "RM",
+        "QL"
+      ]
+    },
+    {
+      "keys": [
+        "Q",
+        "P"
+      ],
+      "scenes": [
+        "LF",
+        "RQ",
+        "PL",
+        "QT",
+        "QS",
+        "EP",
+        "PT"
+      ]
+    },
+    {
+      "keys": [
+        "Q",
+        "S"
+      ],
+      "scenes": [
+        "SQ",
+        "RQ",
+        "ES",
+        "UF",
+        "QS",
+        "TL",
+        "RV"
+      ]
+    },
+    {
+      "keys": [
+        "Q",
+        "T"
+      ],
+      "scenes": [
+        "ET",
+        "RQ",
+        "ES",
+        "QT",
+        "VF",
+        "TL",
+        "QL"
+      ]
+    },
+    {
+      "keys": [
+        "Q",
+        "U"
+      ],
+      "scenes": [
+        "SQ",
+        "LP",
+        "QM",
+        "QT",
+        "EU",
+        "SU",
+        "EU"
+      ]
+    },
+    {
+      "keys": [
+        "Q",
+        "V"
+      ],
+      "scenes": [
+        "SQ",
+        "RQ",
+        "VU",
+        "EV",
+        "VF",
+        "SU",
+        "QL"
+      ]
+    },
+    {
+      "keys": [
+        "R",
+        "C"
+      ],
+      "scenes": [
+        "RC",
+        "EC",
+        "ES",
+        "CL",
+        "VF",
+        "RM",
+        "RV"
+      ]
+    },
+    {
+      "keys": [
+        "R",
+        "F"
+      ],
+      "scenes": [
+        "LF",
+        "MF",
+        "RT",
+        "RP",
+        "CT",
+        "FQ",
+        "RV"
+      ]
+    },
+    {
+      "keys": [
+        "R",
+        "L"
+      ],
+      "scenes": [
+        "PV",
+        "US",
+        "PL",
+        "CL",
+        "RL",
+        "RM",
+        "RV"
+      ]
+    },
+    {
+      "keys": [
+        "R",
+        "M"
+      ],
+      "scenes": [
+        "PV",
+        "MF",
+        "RT",
+        "RP",
+        "EU",
+        "RM",
+        "MC"
+      ]
+    },
+    {
+      "keys": [
+        "R",
+        "P"
+      ],
+      "scenes": [
+        "PV",
+        "EC",
+        "PL",
+        "RP",
+        "CT",
+        "RM",
+        "RV"
+      ]
+    },
+    {
+      "keys": [
+        "R",
+        "Q"
+      ],
+      "scenes": [
+        "LF",
+        "RQ",
+        "RT",
+        "RP",
+        "EU",
+        "FQ",
+        "QL"
+      ]
+    },
+    {
+      "keys": [
+        "R",
+        "S"
+      ],
+      "scenes": [
+        "SQ",
+        "LP",
+        "ES",
+        "RP",
+        "QS",
+        "RM",
+        "RV"
+      ]
+    },
+    {
+      "keys": [
+        "R",
+        "T"
+      ],
+      "scenes": [
+        "SQ",
+        "LP",
+        "RT",
+        "QT",
+        "CT",
+        "RM",
+        "RV"
+      ]
+    },
+    {
+      "keys": [
+        "R",
+        "U"
+      ],
+      "scenes": [
+        "UM",
+        "RQ",
+        "VU",
+        "CL",
+        "RL",
+        "SU",
+        "RV"
+      ]
+    },
+    {
+      "keys": [
+        "R",
+        "V"
+      ],
+      "scenes": [
+        "PV",
+        "RQ",
+        "PL",
+        "UF",
+        "VF",
+        "RM",
+        "RV"
+      ]
+    },
+    {
+      "keys": [
+        "S",
+        "L"
+      ],
+      "scenes": [
+        "SQ",
+        "TV",
+        "PL",
+        "MS",
+        "RL",
+        "SU",
+        "QL"
+      ]
+    },
+    {
+      "keys": [
+        "S",
+        "T"
+      ],
+      "scenes": [
+        "SQ",
+        "MF",
+        "ES",
+        "QT",
+        "CT",
+        "SU",
+        "PT"
+      ]
+    },
+    {
+      "keys": [
+        "S",
+        "V"
+      ],
+      "scenes": [
+        "PV",
+        "US",
+        "ES",
+        "EV",
+        "QS",
+        "VC",
+        "QL"
+      ]
+    },
+    {
+      "keys": [
+        "T",
+        "L"
+      ],
+      "scenes": [
+        "LF",
+        "TV",
+        "PL",
+        "QT",
+        "VF",
+        "TL",
+        "MC"
+      ]
+    },
+    {
+      "keys": [
+        "U",
+        "L"
+      ],
+      "scenes": [
+        "LF",
+        "US",
+        "QM",
+        "CL",
+        "EU",
+        "TL",
+        "EU"
+      ]
+    },
+    {
+      "keys": [
+        "U",
+        "M"
+      ],
+      "scenes": [
+        "UM",
+        "MF",
+        "VU",
+        "QT",
+        "PM",
+        "EP",
+        "EU"
+      ]
+    },
+    {
+      "keys": [
+        "U",
+        "S"
+      ],
+      "scenes": [
+        "SQ",
+        "US",
+        "QM",
+        "UF",
+        "QS",
+        "SU",
+        "EU"
+      ]
+    },
+    {
+      "keys": [
+        "U",
+        "T"
+      ],
+      "scenes": [
+        "UM",
+        "TV",
+        "PL",
+        "QT",
+        "EU",
+        "TL",
+        "EU"
+      ]
+    },
+    {
+      "keys": [
+        "U",
+        "V"
+      ],
+      "scenes": [
+        "PV",
+        "US",
+        "VU",
+        "MS",
+        "CT",
+        "VC",
+        "EU"
+      ]
+    },
+    {
+      "keys": [
+        "V",
+        "L"
+      ],
+      "scenes": [
+        "PV",
+        "TV",
+        "PL",
+        "UF",
+        "VF",
+        "TL",
+        "QL"
+      ]
+    },
+    {
+      "keys": [
+        "V",
+        "T"
+      ],
+      "scenes": [
+        "ET",
+        "TV",
+        "CF",
+        "QT",
+        "VF",
+        "SU",
+        "RV"
+      ]
+    }
+  ]
+}
