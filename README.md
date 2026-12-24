@@ -1,11 +1,13 @@
 # Code Crush ♥
-[Essayer la V8](https://benjsei.github.io/code-crush/versions/v8/) · [Voir les 12 profils illustrés](docs/profils.md) · [Comparer les versions](https://benjsei.github.io/code-crush/versions/)
+[Essayer la V9](https://benjsei.github.io/code-crush/versions/v9/) · [Voir les 12 profils illustrés](docs/profils.md) · [Comparer les versions](https://benjsei.github.io/code-crush/versions/)
 
 **Qu’est-ce qui me plaît encore dans le développement avec l’IA, et quel travail ai-je envie d’essayer ensuite ?** Code Crush aide un développeur à répondre à cette question en partant de situations vécues. Le résultat sert aussi de support à un entretien de développement professionnel, si la personne souhaite le partager.
 
 **Ambition de l’étude.** Comprendre ce qui soutient ou fragilise l’envie de développer à l’heure des agents IA, puis donner aux équipes l’occasion d’agir. Le terrain envisagé est une grande DSI française. Une publication portée par AXA dépendra du mandat interne et des résultats effectivement recueillis. [Plan, protocole, analyse et critères de publication](docs/plan-etude.md).
 
 ## Ce que la personne obtient aujourd’hui
+
+Le bilan affiche directement « Ton envol de carrière » : les pistes du profil, un premier pas par métier et la possibilité d’explorer les 21 rôles ou d’en ajouter un à sa carte privée.
 
 En 13 choix, la personne identifie un geste qu’elle aime, l’évolution qu’elle ressent avec l’IA et un essai à tenter. Elle peut adapter sa carte pour en discuter avec son manager. L’approfondissement facultatif retrouve les radars avant/avec IA, la reconnaissance et les métiers. Trois dimensions donnent du relief au bilan :
 

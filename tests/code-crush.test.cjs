@@ -256,3 +256,16 @@ test('Parcours court complet, retour, approfondissement et bilan final',()=>{
     assert.doesNotMatch(work.innerHTML,/undefined|NaN/);
   }finally{work.querySelectorAll=previous}
 });
+
+test('Bilan court : les pistes et leur premier pas précèdent la carte personnelle',()=>{
+  element('quickExample').onclick();
+  const out=element('work').innerHTML;
+  assert.ok(out.indexOf('id="career-flight"')>out.indexOf('id="persona-name"'));
+  assert.ok(out.indexOf('id="career-flight"')<out.indexOf('id="myTrial"'));
+  assert.match(out,/Direction de département d’ingénierie<\/h4>/);
+  const choice=element('flightChoice');choice.value='8';choice.onchange();
+  element('keepRole').onclick();
+  assert.match(element('myTrial').value,/Métier à explorer : Data analyst/);
+  assert.ok(!Object.hasOwn(evaluate('pulseRecord()'),'career'));
+  evaluate('leaveDemo()');
+});
