@@ -184,3 +184,75 @@ for(const [key, titles] of Object.entries(expectedCareerExamples)){
     assert.ok(output.includes('<h4>Mobilité hors développement</h4>'));
   });
 }
+
+const {summarize}=require('../scripts/bilan-etude.cjs');
+const dictionary=require('../etude/codage.json');
+test('V8 : 13 choix, six variables de recherche, dictionnaire et options cohérents',()=>{
+  assert.equal(evaluate('new Set(pulseOrder).size'),13);
+  for(const [key,def] of Object.entries(dictionary)){
+    const q=evaluate(key==='pleasure'?'Q[18]':"pulseQuestion('"+key+"')");
+    assert.equal(q.title,def.question);
+    assert.deepEqual(Object.fromEntries(q.choices.map(c=>[c.key,c.label])),def.codes);
+  }
+  assert.equal(evaluate('nextDetailPage(13)'),14);
+});
+test('Exemple court, inquiétude forte, carte personnelle et export volontaire',()=>{
+  const before=JSON.parse(evaluate('JSON.stringify(answers)'));
+  element('quickExample').onclick();
+  assert.match(element('work').innerHTML,/Ton prochain essai/);
+  assert.doesNotMatch(element('work').innerHTML,/export volontaire/);
+  evaluate('demo=false;pulse.worry=4;shortResult()');
+  assert.match(element('work').innerHTML,/inquiétude importante/);
+  assert.match(element('work').innerHTML,/export volontaire/);
+  const rec=JSON.parse(evaluate('JSON.stringify(pulseRecord())'));
+  assert.deepEqual(Object.keys(rec).sort(),['version',...Object.keys(dictionary)].sort());
+  assert.equal(evaluate('nextDetailPage(6)'),14);
+  assert.equal(evaluate('nextDetailPage(17)'),19);
+  evaluate('leaveDemo()');
+  assert.deepEqual(JSON.parse(evaluate('JSON.stringify(answers)')),before);
+});
+test('Étude : cas sans recul, sans IA et sans plaisir choisi exclus de la base principale',()=>{
+  const r={version:'CC8.1',usage:2,pleasure:1,worry:2,agency:3,continuation:3,change:3};
+  const b=summarize([r,{...r,change:2},{...r,usage:0},{...r,change:6},{...r,pleasure:-1}]);
+  assert.equal(b.participations,5);
+  assert.equal(b.changementPrincipal.base,2);
+  assert.deepEqual(b.changementPrincipal.pourcentages,[0,0,50,50,0]);
+  assert.throws(()=>summarize([{...r,nom:'exemple'}]));
+  assert.throws(()=>summarize([{...r,worry:14}]));
+  assert.throws(()=>summarize([{...r,version:'inconnue'}]));
+  assert.deepEqual(summarize([]).changementPrincipal.pourcentages,Array(5).fill(null));
+});
+test('Parcours court complet, retour, approfondissement et bilan final',()=>{
+  evaluate('demo=false;review=false;answers=Array(Q.length).fill(null);pulse={};pulsePage=0;shortMode=true;trialNote=""');
+  const work=element('work');
+  const previous=work.querySelectorAll;
+  let buttons=[];
+  work.querySelectorAll=selector=>{
+    if(selector==='[data-choice]'){
+      buttons=Array.from(work.innerHTML.matchAll(/data-choice="(\d+)"/g),m=>({dataset:{choice:m[1]}}));
+      return buttons;
+    }
+    return [];
+  };
+  try{
+    element('start').onclick();
+    for(let i=0;i<13;i++){
+      assert.equal(evaluate('pulsePage'),i);
+      if(i===2){element('pulseBack').onclick();assert.equal(evaluate('pulsePage'),1);buttons[0].onclick();}
+      buttons[0].onclick();
+    }
+    assert.match(work.innerHTML,/Copier ma carte/);
+    element('deepen').onclick();
+    assert.equal(evaluate('page'),0);
+    const visited=[];
+    while(evaluate('page<Q.length')){
+      const n=evaluate('page');visited.push(n);
+      const q=questions[n];const pick=q.choices[0].key;
+      context.value=q.take>1?[pick]:pick;
+      evaluate('answers[page]=value;go(nextDetailPage(page))');
+    }
+    assert.equal(visited.length,20);
+    assert.match(work.innerHTML,/Et pour la suite de ton parcours/);
+    assert.doesNotMatch(work.innerHTML,/undefined|NaN/);
+  }finally{work.querySelectorAll=previous}
+});

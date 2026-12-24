@@ -1,11 +1,13 @@
 # Code Crush ♥
-[Essayer la V7](https://benjsei.github.io/code-crush/versions/v7/) · [Voir les 12 profils illustrés](docs/profils.md) · [Comparer les versions](https://benjsei.github.io/code-crush/versions/)
+[Essayer la V8](https://benjsei.github.io/code-crush/versions/v8/) · [Voir les 12 profils illustrés](docs/profils.md) · [Comparer les versions](https://benjsei.github.io/code-crush/versions/)
 
 **Qu’est-ce qui me plaît encore dans le développement avec l’IA, et quel travail ai-je envie d’essayer ensuite ?** Code Crush aide un développeur à répondre à cette question en partant de situations vécues. Le résultat sert aussi de support à un entretien de développement professionnel, si la personne souhaite le partager.
 
+**Ambition de l’étude.** Comprendre ce qui soutient ou fragilise l’envie de développer à l’heure des agents IA, puis donner aux équipes l’occasion d’agir. Le terrain envisagé est une grande DSI française. Une publication portée par AXA dépendra du mandat interne et des résultats effectivement recueillis. [Plan, protocole, analyse et critères de publication](docs/plan-etude.md).
+
 ## Ce que la personne obtient aujourd’hui
 
-En 28 questions, elle découvre un persona illustré, les moments qu’elle aime avant et avec l’IA, un plaisir à préserver et une expérience nouvelle à tenter. Trois dimensions donnent du relief au bilan :
+En 13 choix, la personne identifie un geste qu’elle aime, l’évolution qu’elle ressent avec l’IA et un essai à tenter. Elle peut adapter sa carte pour en discuter avec son manager. L’approfondissement facultatif retrouve les radars avant/avec IA, la reconnaissance et les métiers. Trois dimensions donnent du relief au bilan :
 
 | Dimension | Exemple |
 | --- | --- |
@@ -44,6 +46,8 @@ Le questionnaire et ses personas sont une création du projet, nourrie de situat
 
 | Ressource publique | Idée reprise dans Code Crush |
 | --- | --- |
+| [Moving Motivators](https://management30.com/practice/moving-motivators/) · [DevQuiz](https://www.devcareermap.com/) | Choisir un plaisir important, examiner comment une transformation le fait évoluer et se projeter dans une scène courte. Les questions et les illustrations de Code Crush sont originales. |
+| [Microsoft Research · The SPACE of AI](https://www.microsoft.com/en-us/research/publication/the-space-of-ai-real-world-lessons-on-ais-impact-on-developers/) | Étudier aussi la satisfaction et le vécu, en croisant questionnaires et entretiens. |
 | [Table ronde IA Pau](https://youtu.be/BVIrLKjYu4Q?t=1802) | Remonter d’un défaut à l’exemple métier ou à la spécification qui guide l’agent. |
 | [Benjamin Code — Je n’ai plus de plan B à cause de l’IA](https://youtu.be/ftexqszrMRY?t=140) | Ressortir un projet qu’on croyait hors de portée et choisir quand laisser les agents attendre. |
 | [Maggie Appleton — Home-Cooked Software](https://maggieappleton.com/home-cooked-software) · [Design Engineering](https://newsletter.pragmaticengineer.com/p/design-engineering-with-maggie-appleton) | Construire un outil sur mesure pour quelques personnes et retrouver le geste de l’artisan en réglant un prototype. |

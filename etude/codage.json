@@ -1,0 +1,75 @@
+{
+  "usage": {
+    "question": "Ces quatre dernières semaines, à quelle fréquence as-tu utilisé une IA pour développer ?",
+    "codes": {
+      "0": "Jamais",
+      "1": "Moins d’une fois par semaine",
+      "2": "Une à trois journées par semaine",
+      "3": "Quatre journées par semaine ou plus",
+      "4": "Je préfère passer"
+    }
+  },
+  "change": {
+    "question": "Ces quatre dernières semaines, avec l’IA, as-tu eu plus ou moins d’occasions de vivre le moment que tu aimes, par rapport à avant ?",
+    "codes": {
+      "0": "Beaucoup moins",
+      "1": "Un peu moins",
+      "2": "Autant",
+      "3": "Un peu plus",
+      "4": "Beaucoup plus",
+      "5": "Ça dépend des tâches",
+      "6": "Je manque de recul ou de point de comparaison"
+    }
+  },
+  "worry": {
+    "question": "Quand tu penses à l’évolution de ton métier avec l’IA, quelle place prend l’inquiétude aujourd’hui ?",
+    "codes": {
+      "0": "Aucune",
+      "1": "Faible",
+      "2": "Modérée",
+      "3": "Forte",
+      "4": "Très forte",
+      "5": "Je préfère passer"
+    }
+  },
+  "agency": {
+    "question": "Un incident se reproduit et un agent est disponible. Quelle répartition te donne le plus envie de t’y mettre ?",
+    "codes": {
+      "0": "Je garde l’enquête entière, du premier log au correctif.",
+      "1": "L’agent rassemble les traces. Je formule l’hypothèse.",
+      "2": "L’agent propose une cause. J’invente le test qui peut lui donner tort.",
+      "3": "L’agent prépare le correctif. Je rends son déploiement fiable dans vingt équipes.",
+      "4": "L’agent reproduit l’incident. J’en fais un exercice avec un collègue.",
+      "5": "Aucune de ces scènes ne me tente."
+    }
+  },
+  "continuation": {
+    "question": "Si tu avais le choix, à quel point aurais-tu envie de continuer à travailler dans le développement logiciel dans les douze prochains mois ?",
+    "codes": {
+      "0": "Pas du tout",
+      "1": "Peu",
+      "2": "Moyennement",
+      "3": "Beaucoup",
+      "4": "Énormément",
+      "5": "Je ne sais pas encore",
+      "6": "Je préfère passer"
+    }
+  },
+  "pleasure": {
+    "question": "Si l’IA pouvait tout faire, quel plaisir voudrais-tu absolument garder ?",
+    "codes": {
+      "0": "Trouver enfin la cause d’un bug tenace.",
+      "1": "Inventer une solution qui n’existait pas encore.",
+      "2": "Écrire du code dont j’aime la simplicité.",
+      "3": "Comprendre une technique que je ne maîtrisais pas.",
+      "4": "Voir un collègue réussir seul après mon aide.",
+      "5": "Faire adopter une idée à l’échelle de plusieurs équipes.",
+      "6": "Voir quelqu’un gagner du temps grâce à mon travail.",
+      "7": "Trouver à plusieurs une idée que je n’aurais pas eue seul.",
+      "8": "Voir une idée arriver rapidement en production.",
+      "9": "Choisir librement comment résoudre un problème.",
+      "10": "Coder sans voir le temps passer.",
+      "-1": "Je n’ai pas de préférence."
+    }
+  }
+}

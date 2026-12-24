@@ -33,6 +33,8 @@ Dans un atelier EventStorming, le Décodeur cherche les règles implicites, le C
 
 ## Lecture du bilan individuel
 
+Depuis la V8, le parcours court présente sept scènes avec IA, un plaisir prioritaire et cinq questions de contexte. Les numéros ci-dessous correspondent aux 28 questions du parcours approfondi hérité de V7. Les scènes déjà renseignées sont réutilisées. Les réponses d’étude restent distinctes du calcul du persona.
+
 Les questions 1 à 14 alimentent deux radars à douze axes (avant et avec IA). Chaque choix de scène représente deux thèmes ; une réponse neutre n’apporte aucun point. Le surnom vient du radar actuel : quatre scènes retenues au minimum et au moins trois mentions du ou des thèmes en tête. Deux thèmes en tête donnent un duo. Un résultat dispersé ou peu renseigné donne le Caméléon ; aucune scène retenue donne le Joker. Les questions 15 à 25 distinguent reconnaissance, préférences, délégation, freins et envies de projets. Les trois dernières portent sur la pratique à explorer, un ou deux chantiers et une ou deux activités professionnelles. Chaque profil qualifié expose trois évolutions possibles et un essai par rôle. Un duo présente les deux ensembles. Le choix de carrière explicite prime pour les essais demandés. Une personne indécise peut recevoir une hypothèse conditionnelle. Rester dans son rôle et explorer une mobilité hors développement sont des issues prévues.
 
 ## Publication
