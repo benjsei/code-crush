@@ -55,7 +55,15 @@ Le questionnaire et ses personas sont une création du projet, nourrie de situat
 
 Le prototype public est jouable, individuel et sans base de réponses centralisée. **La décision proposée est de financer un pilote volontaire.** Vérifier d’abord trois choses : les personnes se reconnaissent-elles dans les scènes ? Repartent-elles avec une piste qu’elles ont envie d’essayer ? Quelques semaines après, ont-elles pu la tester ? Ces résultats guideront le prochain investissement.
 
-Si le pilote confirme l’intérêt, étudier un espace d’enquêtes avec stockage, campagnes et tableaux de bord agrégés pour repérer les envies d’apprentissage d’un collectif. Définir au préalable la finalité, le volontariat, la confidentialité, les accès et les règles d’agrégation.
+### Deux usages managériaux à explorer
+
+**En entretien individuel**, la personne choisit ce qu’elle partage. Le manager peut lui demander : « Quel travail voudrais-tu faire davantage ? Que veux-tu apprendre ? Sur quel prochain sujet pourrais-tu l’essayer, avec qui ? » Ils conviennent d’une occasion concrète et d’une date pour faire le point.
+
+**Entre managers**, un futur simulateur permettrait de définir la mission de deux équipes, de sélectionner les participants volontaires et de comparer plusieurs compositions. Pour chaque besoin critique, il distinguerait les personnes qui **ont envie de le prendre**, celles qui **peuvent déjà intervenir en autonomie** (expérience confirmée séparément) et celles qui **voudraient apprendre en binôme**. Chaque changement montrerait aussi son effet sur l’équipe de départ.
+
+*Exemple :* une migration mobilise une seule personne autonome sur les reprises de données. L’autre équipe a besoin de cette expertise au même moment. La simulation rend le conflit visible et permet de discuter d’un binôme, d’un appui temporaire ou d’un changement de calendrier. Les disponibilités et la continuité des deux équipes entrent dans la décision.
+
+**Étape proposée après le pilote individuel :** tester cette conversation avec deux managers sur des équipes fictives, avant d’investir dans le stockage, les campagnes et les tableaux de bord. Observer si la simulation révèle une dépendance et conduit à une action utile. Avant tout usage nominatif, préciser les informations partagées, leur finalité, les accès et leur durée de conservation. La décision d’affectation reste une discussion avec les personnes concernées.
 
 [Guide des profils et du barème](docs/profils.md) · [Historique des éditions jouables](https://benjsei.github.io/code-crush/versions/)
 
