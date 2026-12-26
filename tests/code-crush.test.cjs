@@ -269,3 +269,34 @@ test('Bilan court : les pistes et leur premier pas précèdent la carte personne
   assert.ok(!Object.hasOwn(evaluate('pulseRecord()'),'career'));
   evaluate('leaveDemo()');
 });
+
+test('Les deux bilans montrent les radars historiques à 12 axes à côté des pistes de carrière',()=>{
+  element('quickExample').onclick();
+  const work=element('work');
+  function checkPair(){
+    const charts=[...work.innerHTML.matchAll(/<article class="chart".*?<\/article>/gs)];
+    assert.equal(charts.length,2);
+    for(const [chart] of charts)assert.equal((chart.match(/<text /g)||[]).length,12);
+    assert.match(charts[0][0],/Avant l’IA/);
+    assert.match(charts[1][0],/Avec l’IA/);
+  }
+  checkPair();
+  assert.match(work.innerHTML,/id="career-flight"/);
+  const recent=evaluate('JSON.stringify(answers.slice(7,14))');
+  evaluate('answers.fill(null,0,7);shortResult()');
+  assert.match(work.innerHTML,/Aucun moment choisi pour cette période/);
+  const previous=work.querySelectorAll;
+  const first={dataset:{before:'0'}};
+  work.querySelectorAll=selector=>selector==='[data-before]'?[first]:[];
+  try{
+    element('beforeRadar').onclick();
+    first.onclick();element('beforeCancel').onclick();
+    assert.equal(evaluate('stats(answers,0).n'),0);
+    element('beforeRadar').onclick();
+    for(let i=0;i<7;i++)first.onclick();
+    checkPair();
+    assert.equal(evaluate('JSON.stringify(answers.slice(7,14))'),recent);
+    element('deepen').onclick();
+    checkPair();
+  }finally{work.querySelectorAll=previous;evaluate('leaveDemo()')}
+});

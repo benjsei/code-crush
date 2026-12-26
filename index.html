@@ -78,7 +78,7 @@ header .intro{font-size:clamp(17px,1.8vw,22px);max-width:510px;line-height:1.42}
 <p class="intro">Quand l’IA prend une partie du clavier, quel moment as-tu envie de garder pour toi ?</p>
 <p class="intro"><strong>Choisis ce que tu aimes, même quand tu galères.</strong> Tu repartiras avec un portrait et une expérience à tenter, même si tu hésites encore sur la suite.</p>
 <button class="cta" id="start">C’est parti →</button> <button class="secondary" id="quickExample">Exemple court</button>
-<p class="small"><a href="/code-crush/versions/">Comparer les versions</a> · V9</p><p class="small">13 questions · Ton persona ♥ · Ton envol de carrière</p></div>
+<p class="small"><a href="/code-crush/versions/">Comparer les versions</a> · V10</p><p class="small">13 questions · Ton persona ♥ · Tes radars · Ton envol de carrière</p></div>
 <svg viewBox="0 0 420 410" class="poster" aria-hidden="true">
 <defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#241c36"/></pattern></defs>
 <circle cx="211" cy="211" r="177" fill="#ffc847"/><path d="M56 257Q230 171 378 146L381 276Q288 431 100 336Z" fill="url(#dots)"/>
@@ -242,6 +242,10 @@ function nextSteps(snapshot){
  const card=(title,desc)=>'<article class="experiment"><h4>'+title+'</h4><p>'+desc+'</p></article>';
  return '<section class="focus bridge"><h2>Et pour la suite de ton parcours ?</h2>'+careerMap(snapshot)+(p?card(p[0],p[2]):'')+(interests.length?'<h3>Les chantiers qui te tentent</h3>'+interests.map(i=>card(domains[i][0],domains[i][3])).join(''):'')+'<h3>'+ (chosen.length?'Les rôles que tu veux essayer':hinted.length?'Deux hypothèses à essayer':'Ton prochain pas')+'</h3>'+(options.length?options.map(i=>card(careers[i][0],careers[i][2])).join(''):requested.includes(-1)?'<p>Tu veux rester dans ton rôle. Choisis une expérience ci-dessus et réserve-lui une demi-journée dans ton équipe.</p>':'<p>Choisis un collègue dont le quotidien t’intrigue et observe une de ses activités. Quel moment aurais-tu envie de prendre en charge ?</p>')+'<p><b>À discuter si tu le souhaites, en entretien :</b> « Quelle occasion réelle pourrais-je avoir d’essayer ça, et quand fera-t-on le point ? »</p></section>';
 }
+function radarPair(a,b,peak,max){
+ return '<h3 class="radtitle">Ce que tu prends plaisir à faire</h3><p class="guide">Plus une branche est longue, plus ce thème revient dans tes moments préférés. Aucun niveau à atteindre.</p>'+
+ '<div class="grid">'+chart(a,false,max)+chart(b,true,max)+'</div><div class="split"><span class="muted">Un anneau par choix. Échelle commune de 0 à '+max+'.</span>'+(peak<7&&(a.n||b.n)?'<button id="scale" class="flat">'+(fixed?'Ajuster le zoom':'Échelle fixe sur 7')+'</button>':'')+'</div>'+(a.n!==b.n?'<p class="muted">Tu as retenu un nombre différent de moments selon la période. Les longueurs ne sont donc pas directement comparables.</p>':'')+detailsFor(a,b);
+}
 function result(){
  const a=stats(answers,0),b=stats(answers,7);
  const peak=Math.max(3,...a.values.concat(b.values).map(e=>e.proof.length));
@@ -251,10 +255,8 @@ function result(){
  const together=[a,b].some(s=>s.n>=4&&['E','T','L'].every(k=>s.values.find(v=>v.key===k).proof.length>=2));
  const occasion=answers[19]===8?'<p>Tu ne signales pas de frein particulier.</p>':answers[19]===9?'<p>Tu as signalé une autre difficulté.</p>':'<p><b>Ce qui te pèse</b> · '+label(19)+' '+barriers[answers[19]]+'</p>';
  work.innerHTML=(demo?'<div class="demobar"><b>Exemple fictif</b><label>Tester un persona <select id="demoPersona"><option value="">Choisir…</option>'+Object.keys(sideRoutes).map(k=>'<option value="'+k+'">'+crushProfiles[k][0]+'</option>').join('')+'</select></label><div class="pair"><button data-mode="4" aria-pressed="'+(answers[20]===4)+'">Organisation IT</button><button data-mode="6" aria-pressed="'+(answers[20]===6)+'">Métier</button><button id="leave">Quitter l’exemple</button></div><small>Les boutons de projet modifient les réponses 21 à 23. Compare le type de projet qui t’attire.</small></div>':'')+
- crushCard(b)+pleasureBridge(b)+nextSteps(b)+'<details class="fold"><summary>Voir mes radars, ma reconnaissance et mes réponses en détail</summary>'+
- '<h3 class="radtitle">Ce que tu prends plaisir à faire</h3><p class="guide">Plus une branche est longue, plus ce thème revient dans tes moments préférés. Aucun niveau à atteindre.</p>'+
- '<div class="grid">'+chart(a,false,max)+chart(b,true,max)+'</div><div class="split"><span class="muted">Un anneau par choix. Échelle commune de 0 à '+max+'.</span>'+(peak<7&&(a.n||b.n)?'<button id="scale" class="flat">'+(fixed?'Ajuster le zoom':'Échelle fixe sur 7')+'</button>':'')+'</div>'+(a.n!==b.n?'<p class="muted">Tu as retenu un nombre différent de moments selon la période. Les longueurs ne sont donc pas directement comparables.</p>':'')+
- detailsFor(a,b)+socialBlock()+
+ crushCard(b)+pleasureBridge(b)+nextSteps(b)+radarPair(a,b,peak,max)+'<details class="fold"><summary>Ma reconnaissance et mes réponses en détail</summary>'+
+socialBlock()+
  '<section class="focus"><h3>Le plaisir de coder avec l’IA</h3><p><b>Ce que tu délègues</b> · '+label(17)+'</p>'+occasion+(together?'<p><b>Une piste à explorer</b> · Le rôle de tech lead peut associer trois plaisirs qui reviennent dans tes choix, la technique, la transmission et les décisions en équipe.</p>':'')+'</section>'+
  '<div class="duo">'+impactBlock()+'<section class="zone time"><div class="tag">Ta demi-journée idéale</div><h3>'+label(24)+'</h3><p><b>Ces quatre dernières semaines</b> · '+label(23)+'</p><p>'+line+' '+more+'</p></section></div>'+
  '</details><footer><button id="review" class="secondary">Revoir mes choix</button><a class="flat" href="/code-crush/versions/">Comparer les versions</a><button id="print" class="secondary">Imprimer / PDF</button><a href="#avis" class="cta feedbackLink">Donner mon avis</a><button id="again" class="flat">'+(demo?'Quitter l’exemple':'Recommencer')+'</button></footer>';
@@ -329,14 +331,30 @@ function flightPlan(snapshot){
  const item=i=>'<article class="experiment"><h4>'+careers[i][0]+'</h4><p>'+careers[i][1]+'.</p><p><b>Premier pas</b> · '+careers[i][2]+'</p></article>';
  return '<section class="focus bridge" id="career-flight"><h2>Ton envol de carrière</h2><p>'+intro+'</p>'+paths.map(item).join('')+'<label>Quel métier aimerais-tu essayer ? <select id="flightChoice"><option value="">Choisir parmi les '+careers.length+' pistes…</option>'+careers.map((c,i)=>'<option value="'+i+'">'+c[0]+'</option>').join('')+'</select></label><div id="flightPreview" aria-live="polite"></div></section>';
 }
+function beforeMoment(i,draft){
+ const q=Q[i];
+ work.innerHTML='<div class="tag">Mon radar avant l’IA · '+(i+1)+' / 7</div><h2>'+q.title+'</h2><div class="answers">'+q.choices.map((choice,k)=>'<button class="opt" data-before="'+k+'" aria-pressed="'+(draft[i]===choice.key)+'"><span aria-hidden="true">♡</span><span>'+choice.label+'</span></button>').join('')+'</div><footer><button id="beforeBack" class="secondary">← Retour</button><button id="beforeCancel" class="flat">Revenir au bilan sans enregistrer</button></footer>';
+ for(const button of work.querySelectorAll('[data-before]'))button.onclick=()=>{
+  draft[i]=q.choices[Number(button.dataset.before)].key;
+  if(i<6){beforeMoment(i+1,draft);return}
+  answers.splice(0,7,...draft);shortResult();
+ };
+ byId('beforeBack').onclick=()=>i?beforeMoment(i-1,draft):shortResult();
+ byId('beforeCancel').onclick=shortResult;
+ work.focus({preventScroll:true});window.scrollTo(0,0);
+}
 function shortResult(){
  const snapshot=stats(answers,7),joy=joys[answers[18]],leaders=snapshot.leaders.filter(a=>a.proof.length>=3);
+ const before=stats(answers,0);
+ const peak=Math.max(3,...before.values.concat(snapshot.values).map(axis=>axis.proof.length));
  const theme=leaders.length===1?leaders[0].key:null;
  const index=joy?answers[18]:theme?joyByTheme[theme]:null;
  const trial=incidentTrials[pulse.agency]||bridges[index]?.[1]||'Sur une même tâche, commence une fois seul et une fois avec un agent. Quel moment voudrais-tu refaire ?';
  const variation=pulseQuestion('change').choices[pulse.change].label;
  const concern=pulse.worry>=3&&pulse.worry<=4?'Tu exprimes aussi une inquiétude importante. Si tu le souhaites, pars de cette tâche précise pour discuter de ce que tu voudrais garder en main.':'';
- work.innerHTML=(demo?'<div class="demobar">Exemple fictif <button id="leaveQuick">Quitter l’exemple</button></div>':'')+crushCard(snapshot)+'<article class="experiment"><h3>♥ Le moment à garder</h3><p>'+(joy?joy[1]:'Tu gardes plusieurs possibilités ouvertes.')+'</p><p>Évolution que tu ressens : '+variation+'.</p><p>'+concern+'</p><h3>Ton prochain essai</h3><p>'+trial+'</p></article>'+flightPlan(snapshot)+'<article class="experiment"><label>Ma carte pour un échange, à adapter avec mes mots<textarea rows="5" id="myTrial"></textarea></label><button id="copyTrial" class="secondary">Copier ma carte</button><span id="copyState" role="status"></span></article><details class="fold"><summary>Un plaisir voisin à découvrir</summary>'+discoveries(leaders)+'</details>'+(demo?'':'<details class="fold"><summary>Participer à un pilote · export volontaire</summary><p>Le site ne transmet aucune réponse. Tu peux partager ces six réponses codées avec l’organisateur du pilote si tu le souhaites. Relis-les avant de les copier. Ta carte personnelle reste ici.</p><pre>'+JSON.stringify(pulseRecord(),null,2)+'</pre><button id="copyStudy" class="secondary">Copier mes six réponses</button><span id="studyState" role="status"></span> <a href="/code-crush/etude/">Questions, codes et protocole</a></details>')+'<footer><button id="deepen" class="secondary">Approfondir mon portrait</button><button id="revPulse" class="flat">Revoir mes choix</button><a href="/code-crush/versions/">Versions</a></footer>';
+ work.innerHTML=(demo?'<div class="demobar">Exemple fictif <button id="leaveQuick">Quitter l’exemple</button></div>':'')+crushCard(snapshot)+radarPair(before,snapshot,peak,fixed?7:peak)+'<button class="secondary" id="beforeRadar">'+(before.n?'Revoir mes moments avant l’IA':'Renseigner mon radar avant l’IA · 7 moments')+'</button><article class="experiment"><h3>♥ Le moment à garder</h3><p>'+(joy?joy[1]:'Tu gardes plusieurs possibilités ouvertes.')+'</p><p>Évolution que tu ressens : '+variation+'.</p><p>'+concern+'</p><h3>Ton prochain essai</h3><p>'+trial+'</p></article>'+flightPlan(snapshot)+'<article class="experiment"><label>Ma carte pour un échange, à adapter avec mes mots<textarea rows="5" id="myTrial"></textarea></label><button id="copyTrial" class="secondary">Copier ma carte</button><span id="copyState" role="status"></span></article><details class="fold"><summary>Un plaisir voisin à découvrir</summary>'+discoveries(leaders)+'</details>'+(demo?'':'<details class="fold"><summary>Participer à un pilote · export volontaire</summary><p>Le site ne transmet aucune réponse. Tu peux partager ces six réponses codées avec l’organisateur du pilote si tu le souhaites. Relis-les avant de les copier. Ta carte personnelle reste ici.</p><pre>'+JSON.stringify(pulseRecord(),null,2)+'</pre><button id="copyStudy" class="secondary">Copier mes six réponses</button><span id="studyState" role="status"></span> <a href="/code-crush/etude/">Questions, codes et protocole</a></details>')+'<footer><button id="deepen" class="secondary">Approfondir mon portrait</button><button id="revPulse" class="flat">Revoir mes choix</button><a href="/code-crush/versions/">Versions</a></footer>';
+ byId('beforeRadar').onclick=()=>beforeMoment(0,answers.slice(0,7));
+ if(peak<7&&(before.n||snapshot.n))byId('scale').onclick=()=>{fixed=!fixed;shortResult();byId('scale').focus({preventScroll:true})};
  const field=byId('myTrial');
  field.value=trialNote||['Je veux garder : '+(joy?joy[1]:'à explorer'),'Sur un incident : '+pulseQuestion('agency').choices[pulse.agency].label,'Mon prochain essai : '+trial,'Une occasion dans mon équipe : '].join('\n');
  field.oninput=()=>{trialNote=field.value};

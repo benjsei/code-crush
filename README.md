@@ -1,5 +1,5 @@
 # Code Crush ♥
-[Essayer la V9](https://benjsei.github.io/code-crush/versions/v9/) · [Voir les 12 profils illustrés](docs/profils.md) · [Comparer les versions](https://benjsei.github.io/code-crush/versions/)
+[Essayer la V10](https://benjsei.github.io/code-crush/versions/v10/) · [Voir les 12 profils illustrés](docs/profils.md) · [Comparer les versions](https://benjsei.github.io/code-crush/versions/)
 
 **Qu’est-ce qui me plaît encore dans le développement avec l’IA, et quel travail ai-je envie d’essayer ensuite ?** Code Crush aide un développeur à répondre à cette question en partant de situations vécues. Le résultat sert aussi de support à un entretien de développement professionnel, si la personne souhaite le partager.
 
@@ -9,7 +9,7 @@
 
 Le bilan affiche directement « Ton envol de carrière » : les pistes du profil, un premier pas par métier et la possibilité d’explorer les 21 rôles ou d’en ajouter un à sa carte privée.
 
-En 13 choix, la personne identifie un geste qu’elle aime, l’évolution qu’elle ressent avec l’IA et un essai à tenter. Elle peut adapter sa carte pour en discuter avec son manager. L’approfondissement facultatif retrouve les radars avant/avec IA, la reconnaissance et les métiers. Trois dimensions donnent du relief au bilan :
+En 13 choix, la personne identifie un geste qu’elle aime, l’évolution qu’elle ressent avec l’IA et un essai à tenter. Elle peut adapter sa carte pour en discuter avec son manager. Les radars à douze axes sont visibles dès le bilan. Les choix avec IA alimentent le radar actuel. Sept moments facultatifs permettent de tracer celui d’avant sur la même échelle. L’exemple présente les deux périodes déjà renseignées. Trois dimensions donnent du relief au bilan :
 
 | Dimension | Exemple |
 | --- | --- |
